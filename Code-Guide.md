@@ -1,4 +1,4 @@
-This page discusses coding guidelines and best practice throughout the UI.
+#### This page discusses coding guidelines and best practice throughout the UI.
 
 ###### Jump to section
 - [HTML](#html)
@@ -11,7 +11,7 @@ TBD
 
 # CSS
 
-###### Syntax
+### Syntax
 - All CSS selectors must be lowercase and follow the kebab casing pattern (words seperated by dashes). e.g. `.selector-name` instead of `.selectorName`
 - Class names should be as short and succint as possible while remaining descriptive. e.g. `.btn` is short but understandble. `.b` is not.
 - If a declaration has multiple selectors, place each selector on a newline
@@ -48,7 +48,7 @@ TBD
 }
 ```
 
-###### Shorthand notation
+### Shorthand notation
 - Try to avoid using shorthand notation if you are not explicitly using all the properties. If you are using all the properties, use the shorthand. Be as specific as possible while remaining succinct.
 ```
 /* Incorrect */
@@ -62,7 +62,7 @@ TBD
 }
 ```
 
-###### Single vs. Multiple Declarations
+### Single vs. Multiple Declarations
 - If a rule has only one declaration, place the entire rule on a single line. For two or more declarations per rule, place each declaration on its own line.
 - In a block with multiple property declarations, always place the `}` on a new line.
 ```
@@ -76,7 +76,7 @@ TBD
 }
 ```
 
-###### SCSS
+### SCSS
 - Avoid unnecessary nesting. The goal is avoid redundancy.
 ```
 /* Without nesting */
@@ -113,7 +113,7 @@ TBD
 
 ```
 
-###### Comments
+### Comments
 Comments are highly encouraged. Make sure your comments are descriptive and understandable rather than simple restatements of the class names.
 ```
 /* Bad comment */
