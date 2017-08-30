@@ -1,4 +1,4 @@
-This section pertains to coding guidelines used in the UI.
+This page discusses coding guidelines and best practice throughout the UI.
 
 ###### Jump to section
 - [HTML](#html)
