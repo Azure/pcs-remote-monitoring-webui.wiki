@@ -1,4 +1,4 @@
-#### This page discusses coding guidelines and best practice throughout the UI.
+#### This page discusses coding guidelines and best practices used in the UI.
 
 ###### Jump to section
 - [HTML](#html)
@@ -7,10 +7,11 @@
 - [ReactJS](#reactjs)
 
 # HTML
+[Back to top](#)
 TBD
 
 # CSS
-
+[Back to top](#)
 ### Syntax
 - All CSS selectors must be lowercase and follow the kebab casing pattern (words seperated by dashes). e.g. `.selector-name` instead of `.selectorName`
 - Class names should be as short and succint as possible while remaining descriptive. e.g. `.btn` is short but understandble. `.b` is not.
@@ -126,7 +127,9 @@ Comments are highly encouraged. Make sure your comments are descriptive and unde
 ```
 
 # JavaScript
+[Back to top](#)
 TBD
 
 # ReactJS
+[Back to top](#)
 TBD
