@@ -115,7 +115,7 @@ TBD
 ```
 
 ### Comments
-Comments are highly encouraged. Make sure your comments are descriptive and understandable rather than simple restatements of the class names.
+Comments are highly encouraged. Make sure your comments are descriptive and understandable rather than simple restatements of class names.
 ```
 /* Bad comment */
 /* Navigation header class */
