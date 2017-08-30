@@ -1,4 +1,4 @@
-#### This page discusses coding guidelines and best practices used in the UI.
+This page discusses coding guidelines and best practices used in the UI.
 
 ###### Jump to section
 - [HTML](#html)
