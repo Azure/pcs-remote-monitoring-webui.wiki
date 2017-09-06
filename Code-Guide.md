@@ -14,6 +14,7 @@ TBD
 [Back to top](#)
 ### Syntax
 - All CSS selectors must be lowercase and follow the kebab casing pattern (words seperated by dashes). e.g. `.selector-name` instead of `.selectorName`
+- Every selector should be followed by a space before the `{`. e.g. `.selector {` instead of `.selector{`
 - Class names should be as short and succint as possible while remaining descriptive. e.g. `.btn` is short but understandble. `.b` is not.
 - If a declaration has multiple selectors, place each selector on a newline
 ```
