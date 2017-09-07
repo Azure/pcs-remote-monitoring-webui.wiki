@@ -116,7 +116,7 @@ TBD
 ```
 
 ### Comments
-Comments are highly encouraged. Make sure your comments are descriptive and understandable rather than simple restatements of class names.
+- Comments are highly encouraged. Make sure your comments are descriptive and understandable rather than simple restatements of class names.
 ```
 /* Bad comment */
 /* Navigation header class */
@@ -126,12 +126,15 @@ Comments are highly encouraged. Make sure your comments are descriptive and unde
 /* Container element for .nav-title and .nav-actions */
 .nav-header { ... }
 ```
+- Comments should start with a capital letter and strive to be sentences.
+- Every comment should start with a space between the comment syntax and the start of the comment text
 
 # JavaScript
 [Back to top](#)
 ### Comments
 - Comments should start with a capital letter and strive to be sentences.
 - Add [JSDoc](http://usejsdoc.org/) documentation to your classes and methods as much as is reasonable.
+- Every comment should start with a space between the comment syntax and the start of the comment text
 
 # ReactJS
 [Back to top](#)
