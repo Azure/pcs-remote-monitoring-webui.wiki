@@ -129,8 +129,25 @@ Comments are highly encouraged. Make sure your comments are descriptive and unde
 
 # JavaScript
 [Back to top](#)
-TBD
+### Comments
+- Comments should start with a capital letter and strive to be sentences.
+- Add JSDoc 
 
 # ReactJS
 [Back to top](#)
-TBD
+### Commenting
+- ReactJS comments follow the same commenting guidelines as the JavaScript guidelines
+- For each component, comment the accepted `props` for that component in the JSDoc for that component.
+```
+/**
+ * A component that creates a label
+ *
+ * Props:
+ *    text: The label text
+ */
+class Label extends Component {
+    render() {
+        <span className="label">{this.props.text}</span>
+    }
+}
+```
