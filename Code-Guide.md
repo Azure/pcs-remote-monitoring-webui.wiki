@@ -131,6 +131,16 @@ TBD
 
 # JavaScript
 [Back to top](#)
+### Imports
+- Imports in JS files should follow the order 1) JS Files 2) SVG 3) CSS with newlines between each section.
+```
+import ClassName from './className.js';
+
+import MySvg from './mySvg.svg'
+
+import './myCss.css';
+```
+
 ### Comments
 - Comments should start with a capital letter and strive to be sentences.
 - Add [JSDoc](http://usejsdoc.org/) documentation to your classes and methods as much as is reasonable.
