@@ -131,7 +131,7 @@ Comments are highly encouraged. Make sure your comments are descriptive and unde
 [Back to top](#)
 ### Comments
 - Comments should start with a capital letter and strive to be sentences.
-- Add JSDoc 
+- Add [JSDoc](http://usejsdoc.org/) documentation to your classes and methods as much as is reasonable.
 
 # ReactJS
 [Back to top](#)
