@@ -131,6 +131,9 @@ TBD
 
 # JavaScript
 [Back to top](#)
+### Syntax
+- All variable function names should be camelCase
+
 ### Imports
 - Imports in JS files should follow the order 1) JS Files 2) SVG 3) CSS with newlines between each section.
 ```
