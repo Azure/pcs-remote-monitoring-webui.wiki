@@ -134,6 +134,7 @@ TBD
 ### Syntax
 - All variable function names should be camelCase
 - Use single quotes `'` instead of double quotes `"` for strings. Double quotes can be used in situations where it makes sense to do, e.g. when the string contains a single quote and using double quotes prevents having to escape the single quote.
+- Use `undefined`, not `null`
 
 ### Imports
 - Imports in JS files should follow the order 1) JS Files 2) SVG 3) CSS with newlines between each section.
